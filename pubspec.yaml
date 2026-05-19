@@ -1,0 +1,57 @@
+name: zeroproxy_admin
+description: "The admin side app for ZeroProxy."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  device_info_plus: ^12.3.0
+  flutter:
+    sdk: flutter
+  flutter_file_dialog: ^3.0.3
+  flutter_launcher_icons: ^0.14.3
+  flutter_staggered_animations: ^1.1.1
+  google_mlkit_commons: ^0.11.0
+  google_mlkit_face_detection: ^0.13.1
+  http: ^1.1.0
+  image: ^4.5.4
+  image_picker: ^1.1.2
+  intl: ^0.18.1
+  open_filex: ^4.7.0
+  path_provider: ^2.1.5
+  permission_handler: ^11.0.1
+  tflite_flutter: ^0.11.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/admin_app_logo.png"
+  adaptive_icon_background: "#1D4ED8"
+  adaptive_icon_foreground: "assets/admin_app_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/face_net.tflite
+    - assets/admin_app_logo.png
+    - assets/LOGO.jpg
+    - assets/certs/server.crt
+    - assets/fonts/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
